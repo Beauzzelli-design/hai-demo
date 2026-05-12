@@ -1,0 +1,13 @@
+# Environment — never commit API keys
+.env
+
+# Dependencies
+node_modules/
+
+# macOS
+.DS_Store
+
+# Editor
+.vscode/
+.idea/
+*.swp
